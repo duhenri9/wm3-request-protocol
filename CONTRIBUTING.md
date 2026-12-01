@@ -35,3 +35,7 @@ Do not weaken an existing negative control simply to make CI green.
 - keep request definition separate from mutation authority/execution;
 - keep the compact profile genuinely compact;
 - do not add private WM3 prompts, customer data or commercial implementation details.
+
+## Community and security
+
+Follow [community conduct](CODE_OF_CONDUCT.md) and [security reporting](SECURITY.md). Preserve the V1 schema, specification and validator compatibility; use the documented positive and negative CI controls. Do not silently change required fields or publish a breaking contract as V1 without a compatibility and migration review.
